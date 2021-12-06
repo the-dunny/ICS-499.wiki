@@ -7,4 +7,4 @@ Using Jira for project Planning
 #### Languages
 Using Java (Spring), HTML, CSS, SQL, and Javascript (AngularJS) to make the game work. 
 #### Authors
-Barud Tesfay, Eric Thompson, Sam Benvidi, Jack Haben, Jordan Dodd
+Barud Tesfaye, Eric Thompson, Sam Benvidi, Jack Haben, Jordan Dodd
